@@ -1,0 +1,16 @@
+var numbers;
+var values;
+var names;
+var prenoms;
+var num = [1, 2, 3, 4, 5];
+var fruits = [];
+fruits.push("grape");
+fruits.push("strawberry");
+fruits.reverse();
+fruits.sort();
+fruits.pop();
+fruits.unshift("strawberry");
+console.log(fruits);
+console.log(fruits.find(function (fruit) { return fruit === "strawberry"; }));
+console.log(fruits.includes("strawberry"));
+console.log(fruits.length);
